@@ -1,19 +1,17 @@
-# Backups
-*.backup
-*.bak
-*~
-index-digital-world-backup.html
-
-# OS files
-.DS_Store
+﻿# Ignore OS and editor files
 Thumbs.db
+.DS_Store
 
-# Editor files
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# VSCode
 .vscode/
-.idea/
-*.swp
-*.swo
 
-# Temporary files
-*.tmp
-*.temp
+# env
+.env
+
+# OneDrive temp files
+~$*
